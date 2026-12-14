@@ -1,7 +1,44 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>SBE toolkit</title></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SBE toolkit</title>
+<meta name="description" content="SBE toolkit is a private, read-only tool that shows one creator the statistics of their own YouTube channel.">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b1b1b; }
+  h1 { margin-bottom: .2rem; }
+  .tag { color: #555; margin-top: 0; }
+  code { background: #f2f2f2; padding: 0 .25rem; border-radius: 3px; }
+  footer { margin-top: 2.5rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: .95rem; }
+</style>
+</head>
 <body>
 <h1>SBE toolkit</h1>
-<p>SBE toolkit is a private, personal tool used by one person to look at the statistics of their own YouTube channel. It is not a public service and has no other users.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</body></html>
+<p class="tag">A private, read-only statistics tool for one YouTube channel.</p>
+
+<h2>What it is</h2>
+<p>SBE toolkit is a personal tool that runs on its owner's own computer. It helps the owner, a small YouTube creator, see how their own videos are doing and plan what to make next. It is not a public service: there are no accounts to sign up for, and nobody other than the owner uses it.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li><strong>Shows how each of the owner's videos performs</strong>: views, watch time, average view duration, audience retention, subscribers gained, traffic sources, impressions and click-through rate.</li>
+  <li><strong>Lists the owner's own uploads</strong> so each video's numbers can be tracked day by day after it is published.</li>
+  <li><strong>Compares the owner's videos with public videos</strong> on the same topics, using public YouTube data, so the owner can see what is working.</li>
+  <li><strong>Writes a summary spreadsheet</strong> to the owner's own Google Drive, so the owner can read the numbers on their phone.</li>
+</ul>
+
+<h2>Why it asks for access to Google data</h2>
+<p>When the owner signs in with Google, SBE toolkit asks for read-only access and nothing more:</p>
+<ul>
+  <li><code>youtube.readonly</code> (YouTube Data API): to list the owner's own channel and uploaded videos.</li>
+  <li><code>yt-analytics.readonly</code> (YouTube Analytics and Reporting APIs): to read the statistics of the owner's own channel and videos listed above.</li>
+  <li><code>drive.file</code> (Google Drive, optional): to create and update only the one spreadsheet that SBE toolkit itself makes. It cannot see any other file in the owner's Drive.</li>
+</ul>
+<p>SBE toolkit cannot upload, edit or delete videos, comments or anything else on YouTube. The data stays on the owner's computer and in that one spreadsheet. It is never sold, shared or used for advertising. The <a href="privacy.html">privacy policy</a> gives the details.</p>
+
+<footer>
+  <a href="privacy.html">Privacy policy</a>
+</footer>
+</body>
+</html>
